@@ -8,18 +8,21 @@
 <style>
   :root {
     font-family: system-ui, sans-serif;
-    color: #171a1e;
-    background: #fff;
+    color-scheme: dark;
+    color: #f0f5fc;
+    background: #101722;
     font-size: clamp(15px, 1.25vw, 27px);
-    --blue: #00509e;
-    --secondary: #465463;
-    --line: #ccd5dc;
+    --blue: #8bc7ff;
+    --secondary: #b7c5d6;
+    --line: #3a4b60;
   }
   * { box-sizing: border-box; }
+  a { color: var(--blue); }
   [hidden] { display: none !important; }
   body {
     margin: 0;
     min-height: 100svh;
+    background: linear-gradient(160deg, #17243a, #101722 55%);
     display: grid;
     grid-template-rows: auto 1fr auto;
     padding: clamp(1rem, 3.7vh, 2.6rem) clamp(1rem, 4vw, 5rem);
@@ -34,7 +37,11 @@
   }
   header { padding-bottom: .6rem; border-bottom: 2px solid var(--blue); }
   .branding img { display: block; width: auto; }
-  .branding a { min-width: 0; }
+  .branding a {
+    min-width: 0;
+    background: #fff;
+    box-shadow: 0 0 0 .22rem #fff;
+  }
   .branding .lab-logo { width: clamp(7rem, 13vw, 12rem); }
   .branding .department-logo { width: clamp(10rem, 20vw, 17rem); }
   footer { padding-top: .55rem; border-top: 1px solid var(--line); }
@@ -98,7 +105,13 @@
   .findings strong { color: var(--blue); }
   .source { display: flex; align-items: center; gap: .65rem; margin-top: 1rem; }
   .source a { font-size: .88rem; font-weight: 700; color: var(--blue); text-underline-offset: .18em; }
-  .source img { width: 3.8rem; height: 3.8rem; flex: none; image-rendering: pixelated; }
+  .source img {
+    width: 3.8rem;
+    height: 3.8rem;
+    flex: none;
+    image-rendering: pixelated;
+    background: #fff;
+  }
   a:focus-visible { outline: 2px solid var(--blue); outline-offset: .2rem; }
   @media (orientation: portrait) {
     :root { font-size: clamp(13px, min(2.85vw, 1.67svh), 34px); }
